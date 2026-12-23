@@ -40,7 +40,7 @@ jobs:
           ruby -e 'require "yaml"; m=YAML.load_file("config/marsel-execution-manifest.yml"); abort "invalid manifest" unless m["mode"]=="fail-closed"; abort "production mutation must be disabled" unless m.dig("tasks","production_mutation","enabled")==false; abort "manifest permits production write" unless m.dig("defaults","production_write")==false; abort "secrets policy missing" unless m.dig("security","secrets_from_github_only")==true; puts "EXECUTION_MANIFEST=VALID"'
 
       - name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
