@@ -76,7 +76,7 @@ jobs:
           PY
 
       - name: Validate OpenAPI with official ReadMe CLI
-        uses: readmeio/rdme@v10
+        uses: readmeio/rdme@v11
         with:
           rdme: openapi validate .artifacts/roapp.openapi.json
 
@@ -167,11 +167,11 @@ jobs:
           PY
 
       - name: Validate OpenAPI with official ReadMe CLI
-        uses: readmeio/rdme@v10
+        uses: readmeio/rdme@v11
         with:
           rdme: openapi validate .artifacts/roapp.openapi.json
 
       - name: Sync OpenAPI to ReadMe
-        uses: readmeio/rdme@v10
+        uses: readmeio/rdme@v11
         with:
           rdme: openapi upload .artifacts/roapp.openapi.json --key=${{ secrets.README_API_KEY }} --slug=${{ secrets.README_API_DEFINITION_SLUG }}
