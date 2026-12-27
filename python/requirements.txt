@@ -1,2 +1,2 @@
-openai>=3.35.1,<4
+openai>=3.74.1,<4
 python-dotenv>=1.2.4
